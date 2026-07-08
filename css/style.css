@@ -52,7 +52,7 @@ body {
     background-image: url('../img/desert-landscape-with-cacti-sandstorm.jpg');
     background-position: center;
     background-repeat: no-repeat;
-    background-size: cover;
+    background-size: contain;
 }
 
 /* Sticky footer */
@@ -133,7 +133,7 @@ body {
 }
 
 .nav a:hover {
-    background-color: #419310;
+    background-color: #a5ec60;
     color:  var(--dark-color);
 }
 
@@ -149,7 +149,7 @@ body {
 }
 
 .main {
-    background-color: rgba(92, 58, 27, 0.856);
+    background-color: rgba(255, 255, 255, 0.705);
     display: flex;
     flex-direction: column;
     flex-grow: 1;
@@ -161,9 +161,9 @@ body {
 }
 
 .main>aside {
-    background-color: rgba(255, 243, 221, 0.6);
+    background-color: rgba(202, 132, 2, 0.637);
     padding: 0 1rem;
-    border-top: 3px dotted orange;
+    border-top: 3px solid rgb(0, 0, 0);
 }
 
 /* Rodapé */
@@ -181,15 +181,16 @@ body {
 
 .footer-top a {
     font-size: 2rem;
-    color: #b87802;
-    padding: .25rem;
+    color: white;
+    padding: .20rem;
     transition: .25s;
     border-top: 1px solid  var(--dark-color);
 }
 
 .footer-top a:hover {
-    background-color: greenyellow;
+    background-color: #a5ec60;
     color:  var(--dark-color);
+    border-radius: 1rem;
 }
 
 .footer-botton {
@@ -205,13 +206,26 @@ body {
 }
 
 .footer-botton a {
-    color: #b87802;
+    color: #a5ec60;
 }
 
 .footer-botton a:hover {
-    color: greenyellow;
+    color: rgb(252, 252, 252);
 }
 
+/* Classes de uso geral  */
+
+.center {
+    text-align: center;
+}
+
+.red {
+    color: red;
+}
+
+.small {
+    font-size: .75rem;
+}
 
 /* Larguras de telas MD+ */
 @media screen and (min-width: 768px) {
