@@ -6,7 +6,7 @@
 /* Variáveis */
 
 :root {
-    --dark-color: #202020;
+    --dark-color: #0b1e26;
 }
 
 * {
@@ -70,7 +70,7 @@ body {
 
 /* Cabeçalho da página */
 #wrap>header {
-    background-color: rgb(111, 163, 32);
+    background-color: #a5ec60;
 }
 
 .header {
@@ -85,7 +85,7 @@ body {
 }
 
 .header h1 {
-    color: black;
+    color: rgb(0, 0, 0);
     font-size: 2rem;
 }
 
@@ -128,12 +128,12 @@ body {
 
 .nav a {
     padding: .8rem;
-    color: #b87802;
+    color: white;
     transition: .25s;
 }
 
 .nav a:hover {
-    background-color: green;
+    background-color: #419310;
     color:  var(--dark-color);
 }
 
