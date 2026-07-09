@@ -1,0 +1,19 @@
+/* css\cadastro.css */
+/* Folha de estilo de cadastro.html */
+
+.cadastro form {
+    display: block;
+    min-width: 500px;
+    margin: auto;
+}
+
+.cadastro label {
+    display: flex;
+    padding: 0.25rem 0 .5rem 0.25rem;
+
+}
+
+.cadastro input {
+    background-color: black;
+    border: none;
+}

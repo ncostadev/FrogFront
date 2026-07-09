@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="">
+    <link rel="stylesheet" href="css/cadastro.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link rel="icon" href="img/foto_frog-cutout.png">
     <title>Frogs</title>
@@ -72,23 +72,30 @@
 
                         <p>
                             <label for="">Telefone:</label>
-                            <input type="tel" pattern="\(\d{2}\)\d{4}-\d{5}" placeholder="Digite o telefone no formato (99)9999-99999">
+                            <input type="tel" pattern="\(\d{2}\)\d{4}-\d{5}" placeholder="formato (99)9999-99999">
                         </p>
 
                         <p>
-                            <label for="#">Tipo:</label>
-                            <input type="radio" name="aluno">Aluno
-                            <input type="radio" name="professor">Professor
+                            <label for="#">Tipo:
+                            <input type="radio" name="quem">Aluno
+                            <input type="radio" name="quem">Professor
+                            </label>
                         </p>
 
                         <p>
-                            <label for="">Curso:</label>
-                            
+                            <label for="curso">Curso:</label>
+                            <select name="curso" id="curso">
+                                <option value="python">Python</option>
+                            <option value="javascript">JavaScript</option>
+                            <option value="mecanico">Mecânico</option>
+                            <option value="administracao">Administração</option>
+                            </select>
                         </p>
 
                         <p>
                             <button type="submit">Cadastrar</button>
                         </p>
+
                     </form>    
                 </section>
 
